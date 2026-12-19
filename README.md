@@ -40,7 +40,15 @@ curl -X POST localhost:8000/redeem -H "content-type: application/json" \
 
 ## Admin dashboard
 
-A small React app in `dashboard/` for operating the service:
+A small React app in `dashboard/` for operating the service.
+
+![Licenses table with status, seats in use and days left](docs/licenses.png)
+
+![Redemption log for one license: three accepted, one rejected for exceeding the user limit](docs/redemption-log.png)
+
+*Screenshots use sample tenants and a throwaway key.*
+
+What it does:
 
 - sign in with the admin key (kept in session storage only)
 - licenses table with status, seats in use against the maximum, and days left
