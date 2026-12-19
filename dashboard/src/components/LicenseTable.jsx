@@ -20,7 +20,7 @@ export default function LicenseTable({ licenses, selectedId, onSelect, onRevoke 
                 <td>{l.tenant}</td>
                 <td className="mono">{l.installation_id}</td>
                 <td>
-                  <span title="Latest accepted redemption / licensed maximum">{l.users_in_use ?? '—'} / {l.max_users}</span>
+                  <span title="Latest accepted redemption / licensed maximum">{l.users_in_use ?? '-'} / {l.max_users}</span>
                   {l.users_in_use != null && <meter min="0" max={l.max_users} value={l.users_in_use} aria-label="Seats in use" />}
                 </td>
                 <td>

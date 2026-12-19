@@ -10,7 +10,7 @@ export const REASONS = {
 export const reasonLabel = (r) => REASONS[r] ?? r
 
 export function formatDate(iso) {
-  if (!iso) return '—'
+  if (!iso) return '-'
   return new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })
 }
 
